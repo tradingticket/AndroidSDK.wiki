@@ -13,7 +13,7 @@ Add the following dependency to your project:
 ```
 compile 'it.trade.tradeit:tradeit-android-sdk:1.X.X'
 ```
-(Find the latest version [here](https://bintray.com/tradeit/maven/tradeit-android-sdk)
+(Find the latest version [here](https://bintray.com/tradeit/maven/tradeit-android-sdk))
 
 ### Configuring the SDK
 
