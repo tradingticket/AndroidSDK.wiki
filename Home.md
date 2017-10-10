@@ -1,9 +1,9 @@
 # Android Trade.it SDK 
-Android SDK that wraps the Trade.it Java API (https://github.com/tradingticket/JavaApi).
+Android SDK that wraps the Trade.it [Java API](https://github.com/tradingticket/JavaApi)
 
-Detailed Trade It API documentation can be found here: https://www.trade.it/api.
+Detailed Trade It API documentation can be found here: [https://www.trade.it/api](https://www.trade.it/api).
 
-The JCenter repo can be found here: https://bintray.com/tradeit/maven/tradeit-android-sdk
+The JCenter repo can be found here: [https://bintray.com/tradeit/maven/tradeit-android-sdk]()(https://bintray.com/tradeit/maven/tradeit-android-sdk)
 
 For examples usage, see the example app and tests included with the SDK.  
 
@@ -13,7 +13,7 @@ Add the following dependency to your project:
 ```
 compile 'it.trade.tradeit:tradeit-android-sdk:1.X.X'
 ```
-(Find the latest version here: https://bintray.com/tradeit/maven/tradeit-android-sdk)
+(Find the latest version [here](https://bintray.com/tradeit/maven/tradeit-android-sdk)
 
 ### Configuring the SDK
 
@@ -99,7 +99,7 @@ Android custom URI schemes are handled in the `AndroidManifest.xml` file as inte
 </activity>
 
 ```
-For more info on configuring deep linking see the documentation: https://developer.android.com/training/app-indexing/deep-linking.html
+For more info on configuring deep linking see the documentation: [https://developer.android.com/training/app-indexing/deep-linking.html](https://developer.android.com/training/app-indexing/deep-linking.html)
 
 If successful, the OAuthFlow will redirect to your deep link URL and append the `oAuthVerifier` token as a query parameter: `yourScheme://yourHost?oAuthVerifier=370676d4-f584-4d71-8c37-432aa8948059`
 
