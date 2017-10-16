@@ -1,5 +1,11 @@
 ## Configuring the SDK
 
+Add the following dependency to your project:
+```
+compile 'it.trade.tradeit:tradeit-android-sdk:1.X.X'
+```
+(Find the latest version [here](https://bintray.com/tradeit/maven/tradeit-android-sdk))
+
 To use the SDK you will first need to call it's configuration method. You will also need to obtain an API key from https://trade.it or test with "tradeit-test-api-key".
 
 Example in the onCreate method of your main application:
