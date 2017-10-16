@@ -1,5 +1,3 @@
-## Configuring the SDK
-
 Add the following dependency to your project:
 ```
 compile 'it.trade.tradeit:tradeit-android-sdk:1.X.X'
