@@ -13,3 +13,19 @@ linkedBrokerAccount.refreshOrdersStatus(new TradeItCallback<List<TradeItOrderSta
     }
 });
 ```
+
+Cancel an order:
+```Java
+linkedBrokerAccount.cancelOrder(orderNumber, new TradeItCallback<TradeItOrderStatusParcelable>() {
+    @Override
+    public void onSuccess(TradeItOrderStatusParcelable orderStatusParcelable) {
+        //Successfully canceled the order
+    }
+
+    @Override
+    public void onError(TradeItErrorResult error) {
+        // Error
+    }
+});
+
+```
