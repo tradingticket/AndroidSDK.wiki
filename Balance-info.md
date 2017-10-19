@@ -11,5 +11,5 @@ linkedBrokerAccount.refreshBalance(new TradeItCallback<TradeItLinkedBrokerAccoun
     public void onError(TradeItErrorResult error) {
        // an error occured
     }
-}
+});
 ```
