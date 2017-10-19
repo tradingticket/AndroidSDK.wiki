@@ -11,5 +11,5 @@ linkedBrokerAccount.refreshPositions(new TradeItCallback<List<TradeItPositionPar
     public void onError(TradeItErrorResult error) {
         // an error occured
     }
-
+});
 ```
