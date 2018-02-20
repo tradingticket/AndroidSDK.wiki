@@ -1,5 +1,5 @@
 # Android Trade.it SDK 
-Android SDK that wraps the Trade.it [Java API](https://github.com/tradingticket/JavaApi)
+[Android SDK](https://github.com/tradingticket/AndroidSDK) that wraps the Trade.it [Java API](https://github.com/tradingticket/JavaApi)
 
 Detailed Trade It API documentation can be found here: [https://www.trade.it/api](https://www.trade.it/api).
 
