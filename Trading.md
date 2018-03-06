@@ -2,11 +2,11 @@ First create a `TradeItOrder` object to encapsulate the user's intended trade:
 
 ```Java
 TradeItOrderParcelable order = new TradeItOrderParcelable(linkedBrokerAccount, "GE"); // by default it is a market order, quantity: 1, action: buy, expiration: good for day
-order.setAction(TradeItOrderAction.SELL);
-order.setPriceType(TradeItOrderPriceType.LIMIT);
-order.setsetLimitPrice(20.0);
+order.setAction("buy"); // Check order capabilities for valid values
+order.setPriceType("limit"); // Check order capabilities for valid values
+order.setLimitPrice(20.0);
 order.setQuantity(10);
-order.setExpiration(TradeItOrderExpiration.GOOD_UNTIL_CANCELED);
+order.setExpiration("gtc"); // Check order capabilities for valid values
 ```
 
 Then preview the order:
