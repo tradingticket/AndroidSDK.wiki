@@ -4,10 +4,14 @@ To point the SDK at a custom host and inject cookies on each request, implement 
 
 ```Java
 TradeItConfigurationBuilder configurationBuilder = new TradeItConfigurationBuilder(
-                        this.getApplicationContext(),
-                        "tradeit-test-api-key",
-                        TradeItEnvironment.QA)
-                        .withBaseUrl("https://mycustomhost.com/some/path/")
-                        .withRequestCookieProviderParcelable(new RequestCookieProviderParcelableImpl());
-        TradeItSDK.configure(configurationBuilder);
+    this.getApplicationContext(),
+    "tradeit-test-api-key",
+    TradeItEnvironment.QA
+).withBaseUrl(
+    "https://mycustomhost.com/some/path/"
+).withRequestCookieProviderParcelable(
+    new RequestCookieProviderParcelableImpl()
+);
+
+TradeItSDK.configure(configurationBuilder);
 ```
