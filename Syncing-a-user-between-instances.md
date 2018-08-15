@@ -82,5 +82,5 @@ TradeItSDK.getLinkedBrokerManager().linkBrokerWithOauthVerifier(
 ## When an existing broker has been relinked
 Similar to handling the deep link from linking. The `userId` will stay the same, but the `userToken` will change. Updated the `userToken` of the externally persisted linked broker associated with the `userId`.
 
-# When a broker has been unlinked
+## When a broker has been unlinked
 Remove the externally persisted data for the `userId` associated with the unlinked broker.
