@@ -1,6 +1,6 @@
-# Syncing a user's linked brokers across app (SDK) instances
+## Syncing a user's linked brokers across app (SDK) instances
 
-## On app startup
+### On app startup
 A user's linked brokers consistsof the `userId`/`userToken` pairs and the associated broker accounts. After initializing the SDK, you can call the `TradeItLinkedBrokerManager.syncLocalLinkedBrokers()` method to sync the externally saved linked brokers/accounts for a given user.
 
 ```java
@@ -50,7 +50,7 @@ public class MainActivity extends AppCompatActivity {
 }
 ```
 
-## When a new broker has been linked
+### When a new broker has been linked
 A successfully completed OAuth flow should result in a deep link back into your app with a valid `oAuthVerifier` token. This token is submitted to the TradeIt API to complete linking, at which point you will have an instance of a newly created `TradeItLinkedBrokerParcelable` object. Use this object to persist the user's linked broker externally.
 
 ```java
@@ -79,8 +79,8 @@ TradeItSDK.getLinkedBrokerManager().linkBrokerWithOauthVerifier(
 );
 ```
 
-## When an existing broker has been relinked
+### When an existing broker has been relinked
 Similar to handling the deep link from linking. The `userId` will stay the same, but the `userToken` will change. Updated the `userToken` of the externally persisted linked broker associated with the `userId`.
 
-## When a broker has been unlinked
+### When a broker has been unlinked
 Remove the externally persisted data for the `userId` associated with the unlinked broker.
